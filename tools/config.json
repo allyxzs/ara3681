@@ -1,0 +1,33 @@
+{
+ "n": 3681,
+ "name": "Hiking & Backpacking Scale & Distance Calculator",
+ "function": "converts map measurements for backpacking days: real distance and area from the scale you type in",
+ "palette": "#d97706",
+ "layout": "pilltop",
+ "port": 36810,
+ "defaults": [
+  8.0,
+  50000.0,
+  40.0,
+  1.0
+ ],
+ "result": [
+  4.0,
+  500.0,
+  10.0,
+  10.0
+ ],
+ "inputs": [
+  "Map distance (cm)",
+  "Scale denominator (1:x, enter x)",
+  "Map area (cm2)",
+  "Sheets"
+ ],
+ "outputs": [
+  "Real distance (km)",
+  "Meters per map cm",
+  "Real area (km2)",
+  "Total area, all sheets (km2)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 14 H58 V62 L96 78 V100 H34Z\" fill=\"#d97706\"/><path d=\"M28 100 H102\" stroke=\"#d97706\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
